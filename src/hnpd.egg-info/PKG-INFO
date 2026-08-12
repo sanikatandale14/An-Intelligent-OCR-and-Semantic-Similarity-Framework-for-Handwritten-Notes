@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: hnpd
+Version: 0.1.0
+Summary: An Intelligent Adaptive OCR and Hybrid Semantic Similarity Framework
+Requires-Python: >=3.10
+Provides-Extra: quality
+Requires-Dist: numpy>=1.26; extra == "quality"
+Requires-Dist: opencv-python>=4.9; extra == "quality"
+Requires-Dist: streamlit>=1.31; extra == "quality"
+Requires-Dist: matplotlib>=3.8; extra == "quality"

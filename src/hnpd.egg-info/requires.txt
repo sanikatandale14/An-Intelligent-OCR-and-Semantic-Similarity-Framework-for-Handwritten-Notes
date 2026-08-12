@@ -1,0 +1,6 @@
+
+[quality]
+numpy>=1.26
+opencv-python>=4.9
+streamlit>=1.31
+matplotlib>=3.8

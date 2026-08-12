@@ -1,0 +1,16 @@
+# Dataset
+HANDWRITTEN FORM DATASET/
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated outputs
+outputs/
+
+# Logs
+streamlit_boot.log
+
+# Virtual environment
+venv/
+.venv/
